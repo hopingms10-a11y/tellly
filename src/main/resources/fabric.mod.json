@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "tellybridge",
+  "version": "${version}",
+  "name": "TellyBridge",
+  "description": "A single-player bridging helper prototype for Fabric 1.21.11.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hoping.tellybridge.TellyBridgeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
